@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Body ko poori screen ki height di aur flexbox banaya */
+        body {
+            background-color: black;
+            color: rgb(253, 0, 0);
+            margin: 0; /* Browser ke default margin ko hatane ke liye */
+            height: 100vh; /* Poori vertical screen cover karne ke liye */
+            display: flex;
+            flex-direction: column; /* Content ko upar-niche align karne ke liye */
+            justify-content: center; /* Vertical centering (Y-axis) */
+            align-items: center; /* Horizontal centering (X-axis) */
+            gap: 20px; /* <br> ki jagah dono boxes ke beech gap dene ke liye */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ab alag se flex lagane ki zaroorat nahi hai -->
+    <div id="box1">
+        <div id="inerbox" style="width: 1000px; height: 500px; background-color: azure;"><h2 id="head" ></h2></div>
+    </div>
+    
+    <div id="box2">
+        <button id="btn" style="height: 100px; width: 300px;cursor: pointer;">Button</button>
+    </div>
+
+    <script src="text.js"></script>
+</body>
+</html>
